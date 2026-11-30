@@ -97,6 +97,8 @@ Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "TextFields", "Forms and Ann
 EndProject
 Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "TextMarkupAnnotations", "Forms and Annotations\TextMarkupAnnotations\VB.NET\TextMarkupAnnotations.vbproj", "{6EDC2A29-55C3-48D3-9E7C-8CBCC3F3F2DD}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Editing content", "Editing content", "{1713C844-C750-40E5-83C6-D28C07167D72}"
+EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "General operations", "General operations", "{EC74EB52-2BC9-4122-B497-3ED0D51AC94B}"
 EndProject
 Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "CheckIfPasswordProtected", "General operations\CheckIfPasswordProtected\VB.NET\CheckIfPasswordProtected.vbproj", "{2AD13DDE-0675-4651-837C-F5A34203F2C6}"

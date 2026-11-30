@@ -97,6 +97,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TextFields", "Forms and Ann
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TextMarkupAnnotations", "Forms and Annotations\TextMarkupAnnotations\C#\TextMarkupAnnotations.csproj", "{F6A51481-5BC8-4209-BAE3-AE8FFB2BB1C5}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Editing content", "Editing content", "{1713C844-C750-40E5-83C6-D28C07167D72}"
+EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "General operations", "General operations", "{E7C6FCE0-A244-4347-9E50-27434EDBBCFC}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CheckIfPasswordProtected", "General operations\CheckIfPasswordProtected\C#\CheckIfPasswordProtected.csproj", "{DAC8885B-BFB6-4F6A-B4C0-FBDF3A92263E}"
