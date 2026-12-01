@@ -103,6 +103,8 @@
 
 [Remove paths](/Samples/Editing%20content/RemovePaths)
 
+[Remove specific text](/Samples/Editing%20content/RemoveSpecificText)
+
 # Forms and Annotations
 [Text annotations](/Samples/Forms%20and%20Annotations/TextAnnotations)
 

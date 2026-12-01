@@ -22,3 +22,7 @@ This sample shows how to remove images painted on a PDF page.
 [Remove paths](/Samples/Editing%20content/RemovePaths)
 
 This sample shows how to remove vector paths drawn on a PDF page.
+
+[Remove specific text](/Samples/Editing%20content/RemoveSpecificText)
+
+This sample shows how to find and remove text from a PDF document.

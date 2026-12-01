@@ -8,6 +8,7 @@ In this sample, we change the orange color at the top of the page to gray and re
 
 ## See also
 * [Get free time-limited license key](https://bitmiracle.com/pdf-library/download)
+* [Remove specific text](/Samples/Editing%20content/RemoveSpecificText) sample
 * [Remove paths](/Samples/Editing%20content/RemovePaths) sample
 * [Remove painted images](/Samples/Editing%20content/RemovePaintedImages) sample
 * Other [PDF editing features](https://bitmiracle.com/pdf-library/edit/) for your C# and VB.NET solutions
