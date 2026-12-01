@@ -10,3 +10,7 @@ This sample shows how to modify PDF page content using copying of page objects.
 [Find and highlight text](/Samples/Editing%20content/FindAndHighlightText)
 
 This sample shows how to find and highlight phrase in a PDF document.
+
+[Remove paths](/Samples/Editing%20content/RemovePaths)
+
+This sample shows how to remove vector paths drawn on a PDF page.

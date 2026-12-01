@@ -97,6 +97,8 @@
 
 [Find and highlight text](/Samples/Editing%20content/FindAndHighlightText)
 
+[Remove paths](/Samples/Editing%20content/RemovePaths)
+
 # Forms and Annotations
 [Text annotations](/Samples/Forms%20and%20Annotations/TextAnnotations)
 
@@ -179,8 +181,6 @@
 [Paths](/Samples/Graphics/Paths)
 
 [Patterns](/Samples/Graphics/Patterns)
-
-[Remove paths](/Samples/Graphics/RemovePaths)
 
 [Shapes](/Samples/Graphics/Shapes)
 

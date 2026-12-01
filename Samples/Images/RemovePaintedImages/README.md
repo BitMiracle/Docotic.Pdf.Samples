@@ -6,5 +6,5 @@ Use the [PdfPage.RemovePaintedImages](https://api.docotic.com/pdfpage-removepain
 ## See also
 * [Get free time-limited license key](https://bitmiracle.com/pdf-library/download)
 * [Replace image](/Samples/Images/ReplaceImage) sample
-* [Remove paths](/Samples/Graphics/RemovePaths) sample
+* [Remove paths](/Samples/Editing%20content/RemovePaths) sample
 * [Copy page objects](/Samples/Pages%20and%20Navigation/CopyPageObjects) sample
