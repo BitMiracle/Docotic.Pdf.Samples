@@ -27,10 +27,6 @@ This sample shows how to extract text from a page or from entire PDF document.
 
 This sample shows how to extract text by words from a PDF page.
 
-[Find and highlight text](/Samples/Text/FindAndHighlightText)
-
-This sample shows how to find and highlight phrase in a PDF document.
-
 [Fix garbled text](/Samples/Text/FixGarbledText)
 
 This sample shows how to extract text from PDF documents when regular methods produce garbled / unexpected text.

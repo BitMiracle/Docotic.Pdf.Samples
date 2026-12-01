@@ -6,4 +6,4 @@ This sample shows how to extract text by words from a PDF page in C# and VB.NET.
 ## See also
 * [Get free time-limited license key](https://bitmiracle.com/pdf-library/download)
 * [Extract text from PDF in C# and VB.NET](https://bitmiracle.com/pdf-library/pdf-text/extract)
-* [Find and highlight text in a PDF document](/Samples/Text/FindAndHighlightText) sample
+* [Find and highlight text in a PDF document](/Samples/Editing%20content/FindAndHighlightText) sample

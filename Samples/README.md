@@ -95,6 +95,8 @@
 # Editing content
 [Edit PDF page content by copying objects](/Samples/Editing%20content/EditPageContentByCopyingObjects)
 
+[Find and highlight text](/Samples/Editing%20content/FindAndHighlightText)
+
 # Forms and Annotations
 [Text annotations](/Samples/Forms%20and%20Annotations/TextAnnotations)
 
@@ -345,8 +347,6 @@
 [Extract text](/Samples/Text/ExtractText)
 
 [Extract text by words](/Samples/Text/ExtractTextByWords)
-
-[Find and highlight text](/Samples/Text/FindAndHighlightText)
 
 [Fix garbled text](/Samples/Text/FixGarbledText)
 
