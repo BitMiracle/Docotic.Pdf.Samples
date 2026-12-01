@@ -97,19 +97,19 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TextFields", "Forms and Ann
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TextMarkupAnnotations", "Forms and Annotations\TextMarkupAnnotations\C#\TextMarkupAnnotations.csproj", "{F6A51481-5BC8-4209-BAE3-AE8FFB2BB1C5}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Editing content", "Editing content", "{1713C844-C750-40E5-83C6-D28C07167D72}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Editing content", "EditingContent", "{1713C844-C750-40E5-83C6-D28C07167D72}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EditPageContentByCopyingObjects", "Editing content\EditPageContentByCopyingObjects\C#\EditPageContentByCopyingObjects.csproj", "{E4C3F172-9E6F-4F2A-8748-0BDEC7030765}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EditPageContentByCopyingObjects", "EditingContent\EditPageContentByCopyingObjects\C#\EditPageContentByCopyingObjects.csproj", "{E4C3F172-9E6F-4F2A-8748-0BDEC7030765}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FindAndHighlightText", "Editing content\FindAndHighlightText\C#\FindAndHighlightText.csproj", "{857BF02A-F025-40AF-93FA-376228679CB9}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FindAndHighlightText", "EditingContent\FindAndHighlightText\C#\FindAndHighlightText.csproj", "{857BF02A-F025-40AF-93FA-376228679CB9}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoveAllText", "Editing content\RemoveAllText\C#\RemoveAllText.csproj", "{5C7E735A-B1A5-09FB-E554-C55ECE097571}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoveAllText", "EditingContent\RemoveAllText\C#\RemoveAllText.csproj", "{5C7E735A-B1A5-09FB-E554-C55ECE097571}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RemovePaintedImages", "Editing content\RemovePaintedImages\C#\RemovePaintedImages.csproj", "{C3D31BE2-EC25-4F7F-939B-C08E993D139C}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RemovePaintedImages", "EditingContent\RemovePaintedImages\C#\RemovePaintedImages.csproj", "{C3D31BE2-EC25-4F7F-939B-C08E993D139C}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RemovePaths", "Editing content\RemovePaths\C#\RemovePaths.csproj", "{135AAD79-F96A-410E-BA9D-A624585659B7}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "RemovePaths", "EditingContent\RemovePaths\C#\RemovePaths.csproj", "{135AAD79-F96A-410E-BA9D-A624585659B7}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoveSpecificText", "Editing content\RemoveSpecificText\C#\RemoveSpecificText.csproj", "{B04F59AC-EADC-B82A-05AC-33B3F70EBFEB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RemoveSpecificText", "EditingContent\RemoveSpecificText\C#\RemoveSpecificText.csproj", "{B04F59AC-EADC-B82A-05AC-33B3F70EBFEB}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "General operations", "General operations", "{E7C6FCE0-A244-4347-9E50-27434EDBBCFC}"
 EndProject

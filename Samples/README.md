@@ -93,17 +93,17 @@
 [Save PDF page as image with specified resolution](/Samples/Draw%20and%20print%20PDF/SavePageCustomResolution)
 
 # Editing content
-[Edit PDF page content by copying objects](/Samples/Editing%20content/EditPageContentByCopyingObjects)
+[Edit PDF page content by copying objects](/Samples/EditingContent/EditPageContentByCopyingObjects)
 
-[Find and highlight text](/Samples/Editing%20content/FindAndHighlightText)
+[Find and highlight text](/Samples/EditingContent/FindAndHighlightText)
 
-[Remove all searchable text](/Samples/Editing%20content/RemoveAllText)
+[Remove all searchable text](/Samples/EditingContent/RemoveAllText)
 
-[Remove painted images](/Samples/Editing%20content/RemovePaintedImages)
+[Remove painted images](/Samples/EditingContent/RemovePaintedImages)
 
-[Remove paths](/Samples/Editing%20content/RemovePaths)
+[Remove paths](/Samples/EditingContent/RemovePaths)
 
-[Remove specific text](/Samples/Editing%20content/RemoveSpecificText)
+[Remove specific text](/Samples/EditingContent/RemoveSpecificText)
 
 # Forms and Annotations
 [Text annotations](/Samples/Forms%20and%20Annotations/TextAnnotations)

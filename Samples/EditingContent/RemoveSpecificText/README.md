@@ -8,6 +8,6 @@ You can search for text using plain strings or regular expressions, selectively 
 
 ## See also
 * [Get free time-limited license key](https://bitmiracle.com/pdf-library/download)
-* [Remove all searchable text](/Samples/Editing%20content/RemoveAllText) sample
-* [Remove painted images](/Samples/Editing%20content/RemovePaintedImages) sample
+* [Remove all searchable text](/Samples/EditingContent/RemoveAllText) sample
+* [Remove painted images](/Samples/EditingContent/RemovePaintedImages) sample
 * Other [PDF editing features](https://bitmiracle.com/pdf-library/edit/) for your C# and VB.NET solutions

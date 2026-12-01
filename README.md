@@ -16,7 +16,7 @@ Contains C# and VB.NET sample code demonstrating how to use [Docotic.Pdf](https:
 
 [Draw and print PDF](/Samples/Draw%20and%20print%20PDF)
 
-[Editing content](/Samples/Editing%20content)
+[Editing content](/Samples/EditingContent)
 
 [Forms and Annotations](/Samples/Forms%20and%20Annotations)
 

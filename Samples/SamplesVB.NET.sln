@@ -97,19 +97,19 @@ Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "TextFields", "Forms and Ann
 EndProject
 Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "TextMarkupAnnotations", "Forms and Annotations\TextMarkupAnnotations\VB.NET\TextMarkupAnnotations.vbproj", "{6EDC2A29-55C3-48D3-9E7C-8CBCC3F3F2DD}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Editing content", "Editing content", "{1713C844-C750-40E5-83C6-D28C07167D72}"
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Editing content", "EditingContent", "{1713C844-C750-40E5-83C6-D28C07167D72}"
 EndProject
-Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "EditPageContentByCopyingObjects", "Editing content\EditPageContentByCopyingObjects\VB.NET\EditPageContentByCopyingObjects.vbproj", "{E4C3F172-9E6F-4F2A-8748-0BDEC7030765}"
+Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "EditPageContentByCopyingObjects", "EditingContent\EditPageContentByCopyingObjects\VB.NET\EditPageContentByCopyingObjects.vbproj", "{E4C3F172-9E6F-4F2A-8748-0BDEC7030765}"
 EndProject
-Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "FindAndHighlightText", "Editing content\FindAndHighlightText\VB.NET\FindAndHighlightText.vbproj", "{D7C92CBF-5D64-4C35-95DB-CF72EA08C76D}"
+Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "FindAndHighlightText", "EditingContent\FindAndHighlightText\VB.NET\FindAndHighlightText.vbproj", "{D7C92CBF-5D64-4C35-95DB-CF72EA08C76D}"
 EndProject
-Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "RemoveAllText", "Editing content\RemoveAllText\VB.NET\RemoveAllText.vbproj", "{E303D467-69F3-C6A9-70A7-BE2A7A43DA77}"
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "RemoveAllText", "EditingContent\RemoveAllText\VB.NET\RemoveAllText.vbproj", "{E303D467-69F3-C6A9-70A7-BE2A7A43DA77}"
 EndProject
-Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "RemovePaintedImages", "Editing content\RemovePaintedImages\VB.NET\RemovePaintedImages.vbproj", "{3A94DABB-821F-4DFA-B139-B9DE50295DDE}"
+Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "RemovePaintedImages", "EditingContent\RemovePaintedImages\VB.NET\RemovePaintedImages.vbproj", "{3A94DABB-821F-4DFA-B139-B9DE50295DDE}"
 EndProject
-Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "RemovePaths", "Editing content\RemovePaths\VB.NET\RemovePaths.vbproj", "{50471430-05B8-48D6-9CF1-0D4B1E000060}"
+Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "RemovePaths", "EditingContent\RemovePaths\VB.NET\RemovePaths.vbproj", "{50471430-05B8-48D6-9CF1-0D4B1E000060}"
 EndProject
-Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "RemoveSpecificText", "Editing content\RemoveSpecificText\VB.NET\RemoveSpecificText.vbproj", "{0FCB84DD-6657-3F48-7971-FC74E11A5DCA}"
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "RemoveSpecificText", "EditingContent\RemoveSpecificText\VB.NET\RemoveSpecificText.vbproj", "{0FCB84DD-6657-3F48-7971-FC74E11A5DCA}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "General operations", "General operations", "{EC74EB52-2BC9-4122-B497-3ED0D51AC94B}"
 EndProject
