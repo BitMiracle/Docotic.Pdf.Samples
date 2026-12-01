@@ -11,5 +11,5 @@ Note that this sample does not preserve all structural information because it co
 ## See also
 * [Get free time-limited license key](https://bitmiracle.com/pdf-library/download)
 * [Remove paths](/Samples/Editing%20content/RemovePaths) sample
-* [Remove painted images](/Samples/Images/RemovePaintedImages) sample
+* [Remove painted images](/Samples/Editing%20content/RemovePaintedImages) sample
 * [Extract PDF text, paths and images in C# and VB.NET](/Samples/Pages%20and%20Navigation/ExtractPageObjects) sample

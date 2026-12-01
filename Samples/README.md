@@ -97,6 +97,8 @@
 
 [Find and highlight text](/Samples/Editing%20content/FindAndHighlightText)
 
+[Remove painted images](/Samples/Editing%20content/RemovePaintedImages)
+
 [Remove paths](/Samples/Editing%20content/RemovePaths)
 
 # Forms and Annotations
@@ -229,8 +231,6 @@
 [Extract painted images](/Samples/Images/ExtractPaintedImages)
 
 [Image masks](/Samples/Images/ImageMasks)
-
-[Remove painted images](/Samples/Images/RemovePaintedImages)
 
 [Replace image](/Samples/Images/ReplaceImage)
 

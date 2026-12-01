@@ -11,6 +11,10 @@ This sample shows how to modify PDF page content using copying of page objects.
 
 This sample shows how to find and highlight phrase in a PDF document.
 
+[Remove painted image](/Samples/Editing%20content/RemovePaintedImages)
+
+This sample shows how to remove images painted on a PDF page.
+
 [Remove paths](/Samples/Editing%20content/RemovePaths)
 
 This sample shows how to remove vector paths drawn on a PDF page.

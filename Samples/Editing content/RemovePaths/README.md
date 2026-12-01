@@ -7,6 +7,6 @@ Use the [PdfPage.RemovePaths](https://api.docotic.com/pdfpage-removepaths) metho
 
 ## See also
 * [Get free time-limited license key](https://bitmiracle.com/pdf-library/download)
-* [Remove painted images](/Samples/Images/RemovePaintedImages) sample
+* [Remove painted images](/Samples/Editing%20content/RemovePaintedImages) sample
 * [Copy page objects](/Samples/Pages%20and%20Navigation/CopyPageObjects) sample
 * Other [PDF editing features](https://bitmiracle.com/pdf-library/edit/) for your C# and VB.NET solutions
