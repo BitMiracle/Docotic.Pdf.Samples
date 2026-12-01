@@ -2,3 +2,7 @@
 This group contains samples that show how to edit the content of PDF pages. You can find examples of editing text, removing vector graphics and images.
 
 Don't miss [all other samples](/Samples).
+
+[Edit PDF page content by copying objects](/Samples/Editing%20content/EditPageContentByCopyingObjects)
+
+This sample shows how to modify PDF page content using copying of page objects.

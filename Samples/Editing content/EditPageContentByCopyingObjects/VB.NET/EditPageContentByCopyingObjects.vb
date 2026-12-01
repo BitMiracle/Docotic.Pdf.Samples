@@ -2,7 +2,7 @@ Imports BitMiracle.Docotic
 Imports BitMiracle.Docotic.Pdf
 
 Namespace BitMiracle.Docotic.Pdf.Samples
-    Public NotInheritable Class EditPageContent
+    Public NotInheritable Class EditPageContentByCopyingObjects
         Public Shared Sub Main()
             ' NOTE:
             ' Without a license, the library won't allow you to create or read PDF documents.
@@ -11,7 +11,7 @@ Namespace BitMiracle.Docotic.Pdf.Samples
 
             LicenseManager.AddLicenseData("PUT-LICENSE-HERE")
 
-            Dim pathToFile As String = "EditPageContent.pdf"
+            Dim pathToFile As String = "EditPageContentByCopyingObjects.pdf"
 
             Using pdf = New PdfDocument("..\Sample Data\form.pdf")
                 For Each page As PdfPage In pdf.Pages

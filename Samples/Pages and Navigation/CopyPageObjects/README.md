@@ -6,7 +6,7 @@ Use one of the `CopyRange` methods of the `PdfDocument.Pages` collection to copy
 
 You can use this approach to remove or replace specific page content, such as text, by copying only the page objects you want to retain.
 
-Note that this sample does not preserve all structural information because it copies page objects to a different page. See the [Edit PDF page content](/Samples/Pages%20and%20Navigation/EditPageContent) sample for an example of copying page objects within the same page while preserving structural information.
+Note that this sample does not preserve all structural information because it copies page objects to a different page. See the [Edit PDF page content](/Samples/Editing%20contents/EditPageContentByCopyingObjects) sample for an example of copying page objects within the same page while preserving structural information.
 
 ## See also
 * [Get free time-limited license key](https://bitmiracle.com/pdf-library/download)

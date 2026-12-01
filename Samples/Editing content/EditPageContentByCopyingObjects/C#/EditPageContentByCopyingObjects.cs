@@ -3,7 +3,7 @@ using System.Diagnostics;
 
 namespace BitMiracle.Docotic.Pdf.Samples
 {
-    public static class EditPageContent
+    public static class EditPageContentByCopyingObjects
     {
         public static void Main()
         {
@@ -14,7 +14,7 @@ namespace BitMiracle.Docotic.Pdf.Samples
 
             LicenseManager.AddLicenseData("PUT-LICENSE-HERE");
 
-            var pathToFile = "EditPageContent.pdf";
+            var pathToFile = "EditPageContentByCopyingObjects.pdf";
 
             using (var pdf = new PdfDocument(@"..\Sample Data\form.pdf"))
             {

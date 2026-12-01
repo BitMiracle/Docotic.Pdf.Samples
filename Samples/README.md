@@ -93,6 +93,7 @@
 [Save PDF page as image with specified resolution](/Samples/Draw%20and%20print%20PDF/SavePageCustomResolution)
 
 # Editing content
+[Edit PDF page content by copying objects](/Samples/Editing%20content/EditPageContentByCopyingObjects)
 
 # Forms and Annotations
 [Text annotations](/Samples/Forms%20and%20Annotations/TextAnnotations)
@@ -287,8 +288,6 @@
 [Copy pages](/Samples/Pages%20and%20Navigation/CopyPages)
 
 [Create and read named destinations in PDF documents](/Samples/Pages%20and%20Navigation/NamedDestinations)
-
-[Edit PDF page content](/Samples/Pages%20and%20Navigation/EditPageContent)
 
 [Extract text, paths and images](/Samples/Pages%20and%20Navigation/ExtractPageObjects)
 

@@ -1,4 +1,4 @@
-# Edit PDF page content in C# and VB.NET
+# Edit PDF page content by copying objects in C# and VB.NET
 
 This sample shows how to modify PDF page content using the [Docotic.Pdf library](https://bitmiracle.com/pdf-library/).
 
