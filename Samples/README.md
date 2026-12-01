@@ -97,6 +97,8 @@
 
 [Find and highlight text](/Samples/Editing%20content/FindAndHighlightText)
 
+[Remove all searchable text](/Samples/Editing%20content/RemoveAllText)
+
 [Remove painted images](/Samples/Editing%20content/RemovePaintedImages)
 
 [Remove paths](/Samples/Editing%20content/RemovePaths)

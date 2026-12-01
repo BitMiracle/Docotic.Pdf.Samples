@@ -1,0 +1,10 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <StartWorkingDirectory>$(SolutionDir)\Output</StartWorkingDirectory>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="BitMiracle.Docotic.Pdf" Version="10.0.20871-dev" />
+  </ItemGroup>
+</Project>
