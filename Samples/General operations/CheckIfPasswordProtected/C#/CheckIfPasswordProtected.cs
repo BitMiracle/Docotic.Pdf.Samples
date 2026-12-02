@@ -10,7 +10,7 @@ namespace BitMiracle.Docotic.Pdf.Samples
         {
             var message = new StringBuilder();
 
-            string[] documentsToCheck = { "encrypted.pdf", "jfif3.pdf", "public-key-encrypted.pdf" };
+            string[] documentsToCheck = ["encrypted.pdf", "jfif3.pdf", "public-key-encrypted.pdf"];
             foreach (string fileName in documentsToCheck)
             {
                 PdfEncryptionInfo? info = PdfDocument.GetEncryptionInfo(@"..\Sample Data\" + fileName);
@@ -28,7 +28,7 @@ namespace BitMiracle.Docotic.Pdf.Samples
                 else if (info is PdfPublicKeyEncryptionInfo publicKeyInfo)
                 {
                     message.AppendFormat("{0} - is encrypted and requires one of the certificates: ", fileName);
-                    string?[] serialNumbers = publicKeyInfo.GetRecipients().Select(r => r.SerialNumber).ToArray();
+                    var serialNumbers = publicKeyInfo.GetRecipients().Select(r => r.SerialNumber).ToArray();
                     message.Append(string.Join(", ", serialNumbers));
                 }
             }

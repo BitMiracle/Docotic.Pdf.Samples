@@ -10,7 +10,7 @@ namespace BitMiracle.Docotic.Pdf.Samples
     class AwsCertificateGenerator : X509SignatureGenerator
     {
         private const string SubjectDn = "CN=self-generated cert,OU=Docotic.Pdf samples,O=Bit Miracle";
-        private static readonly byte[] SerialNumber = new byte[] { 17, 59, 46 };
+        private static readonly byte[] SerialNumber = [17, 59, 46];
         private static readonly DateTimeOffset NotBefore = DateTime.UtcNow;
         private static readonly DateTimeOffset NotAfter = NotBefore.AddYears(2);
 

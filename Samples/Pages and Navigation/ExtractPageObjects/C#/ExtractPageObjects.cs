@@ -300,7 +300,7 @@ namespace BitMiracle.Docotic.Pdf.Samples
             );
         }
 
-        private static Brush ToGdiBrush(PdfBrushInfo brush)
+        private static SolidBrush ToGdiBrush(PdfBrushInfo brush)
         {
             return new SolidBrush(ToGdiColor(brush.Color, brush.Opacity));
         }
