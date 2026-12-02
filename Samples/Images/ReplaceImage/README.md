@@ -12,3 +12,4 @@ Replacing an image can cause unexpected and/or unpleasant visual results. For ex
 ## See also
 * [Get free time-limited license key](https://bitmiracle.com/pdf-library/download)
 * [Remove and replace images](https://bitmiracle.com/pdf-library/edit/#remove-images)
+* [Replace text](/Samples/EditingContent/ReplaceText) sample

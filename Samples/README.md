@@ -105,6 +105,8 @@
 
 [Remove specific text](/Samples/EditingContent/RemoveSpecificText)
 
+[Replace text](/Samples/EditingContent/ReplaceText)
+
 # Forms and Annotations
 [Text annotations](/Samples/Forms%20and%20Annotations/TextAnnotations)
 

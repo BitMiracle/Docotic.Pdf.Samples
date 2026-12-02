@@ -26,3 +26,7 @@ This sample shows how to remove vector paths drawn on a PDF page.
 [Remove specific text](/Samples/EditingContent/RemoveSpecificText)
 
 This sample shows how to find and remove text from a PDF document.
+
+[Replace text](/Samples/EditingContent/ReplaceText)
+
+This sample shows how to replace text in a PDF document.

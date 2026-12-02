@@ -8,6 +8,7 @@ In this sample, we change the orange color at the top of the page to gray and re
 
 ## See also
 * [Get free time-limited license key](https://bitmiracle.com/pdf-library/download)
+* [Replace text](/Samples/EditingContent/ReplaceText) sample
 * [Remove specific text](/Samples/EditingContent/RemoveSpecificText) sample
 * [Remove paths](/Samples/EditingContent/RemovePaths) sample
 * [Remove painted images](/Samples/EditingContent/RemovePaintedImages) sample
