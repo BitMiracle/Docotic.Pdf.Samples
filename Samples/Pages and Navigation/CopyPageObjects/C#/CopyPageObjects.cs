@@ -30,9 +30,10 @@ namespace BitMiracle.Docotic.Pdf.Samples
                     // Set to true to ignore marked content, such as layers and tagged PDF data.
                     //
                     // This sample does not preserve all structural information because page
-                    // objects are copied to a different page. See the EditPageContent sample for
-                    // an example of copying page objects within the same page while preserving all
-                    // structural information.
+                    // objects are copied to a different page. See the
+                    // EditingContent/EditPageContentByCopyingObjects sample for an example of
+                    // copying page objects within the same page while preserving all structural
+                    // information.
                     FlattenMarkedContent = false,
 
                     // Usually, leave this option set to false to ensure proper handling of

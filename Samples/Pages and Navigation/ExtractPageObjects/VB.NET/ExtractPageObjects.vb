@@ -42,8 +42,8 @@ Namespace BitMiracle.Docotic.Pdf.Samples
                         ' * Preserve transparency groups in XObjects.
                         ' * Process layers Or tagged content.
                         '
-                        ' See the EditPageContent sample for an example of handling
-                        ' marked content And XObjects.
+                        ' See the EditingContent/EditPageContentByCopyingObjects sample for an
+                        ' example of handling marked content And XObjects.
                         Dim options = New PdfObjectExtractionOptions With {
                             .FlattenMarkedContent = True,
                             .FlattenXObjects = True
