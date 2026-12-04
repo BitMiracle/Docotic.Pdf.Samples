@@ -1,5 +1,4 @@
-﻿using BitMiracle.Docotic.Pdf;
-using Eto.Forms;
+﻿using Eto.Forms;
 
 namespace BitMiracle.Docotic.Pdf.Samples.PrintPdfEtoForms
 {
@@ -16,7 +15,7 @@ namespace BitMiracle.Docotic.Pdf.Samples.PrintPdfEtoForms
                 if (printDialog.PrintSettings == null)
                     printDialog.PrintSettings = new PrintSettings();
 
-                var range = new Range<int>(1, pdf.PageCount);
+                var range = new Range<int>(1, pdf.Pages.Count);
                 printDialog.PrintSettings.MaximumPageRange = range;
                 printDialog.PrintSettings.SelectedPageRange = range;
 
