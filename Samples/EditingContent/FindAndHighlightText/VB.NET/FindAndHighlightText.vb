@@ -35,10 +35,9 @@ Namespace BitMiracle.Docotic.Pdf.Samples
                         Continue For
                     End If
 
-                    Dim firstSpan As PdfTextSpan = spans(0)
-                    Dim page As PdfPage = pages(firstSpan.PageIndex)
+                    Dim page As PdfPage = pages(m.PageIndex)
                     Dim annot As PdfHighlightAnnotation = page.AddHighlightAnnotation(
-                        String.Empty, firstSpan.Bounds, highlightColor)
+                        String.Empty, spans(0).Bounds, highlightColor)
                     If spans.Length > 1 Then
                         annot.SetTextBounds(spans.Select(Function(s) CType(s.Bounds, PdfQuadrilateral)))
                     End If

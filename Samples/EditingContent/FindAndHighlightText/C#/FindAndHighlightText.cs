@@ -39,10 +39,9 @@ namespace BitMiracle.Docotic.Pdf.Samples
                     if (spans.Length == 0)
                         continue;
 
-                    PdfTextSpan firstSpan = spans[0];
-                    PdfPage page = pages[firstSpan.PageIndex];
+                    PdfPage page = pages[m.PageIndex];
                     PdfHighlightAnnotation annot = page.AddHighlightAnnotation(
-                        string.Empty, firstSpan.Bounds, highlightColor);
+                        string.Empty, spans[0].Bounds, highlightColor);
                     if (spans.Length > 1)
                         annot.SetTextBounds(spans.Select(s => (PdfQuadrilateral)s.Bounds));
 
