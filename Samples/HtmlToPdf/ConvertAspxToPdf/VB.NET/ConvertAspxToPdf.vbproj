@@ -45,11 +45,11 @@
     <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="BitMiracle.Docotic.Pdf, Version=10.0.20883.0, Culture=neutral, PublicKeyToken=221650e173990c07, processorArchitecture=MSIL">
-      <HintPath>packages\BitMiracle.Docotic.Pdf.10.0.20883-dev\lib\netstandard2.0\BitMiracle.Docotic.Pdf.dll</HintPath>
+    <Reference Include="BitMiracle.Docotic.Pdf, Version=10.0.20889.0, Culture=neutral, PublicKeyToken=221650e173990c07, processorArchitecture=MSIL">
+      <HintPath>packages\BitMiracle.Docotic.Pdf.10.0.20889\lib\netstandard2.0\BitMiracle.Docotic.Pdf.dll</HintPath>
     </Reference>
-    <Reference Include="BitMiracle.Docotic.Pdf.HtmlToPdf, Version=10.0.20883.0, Culture=neutral, PublicKeyToken=cbce8eeb76d0abf3, processorArchitecture=MSIL">
-      <HintPath>packages\BitMiracle.Docotic.Pdf.HtmlToPdf.10.0.20883-dev\lib\netstandard2.0\BitMiracle.Docotic.Pdf.HtmlToPdf.dll</HintPath>
+    <Reference Include="BitMiracle.Docotic.Pdf.HtmlToPdf, Version=10.0.20889.0, Culture=neutral, PublicKeyToken=cbce8eeb76d0abf3, processorArchitecture=MSIL">
+      <HintPath>packages\BitMiracle.Docotic.Pdf.HtmlToPdf.10.0.20889\lib\netstandard2.0\BitMiracle.Docotic.Pdf.HtmlToPdf.dll</HintPath>
     </Reference>
     <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=11.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
       <HintPath>packages\Microsoft.Bcl.AsyncInterfaces.11.0.0\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
